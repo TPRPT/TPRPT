@@ -29,13 +29,6 @@ May 10–14, 2027 · Pittsburgh, USA
 
 April 13–17, 2026 · Barcelona, Spain
 
-**KSC 2025 (Korea Software Congress 2025)**
-
-- *Effects of Different Lying-Down Postures on 3D Manipulation Performance in Mixed Reality*  
-  pp. 1073–1075 (in Korean)
-
-December 16–19, 2025 · Yeosu, South Korea
-
 <br>
 
 ### 🎓 Education
