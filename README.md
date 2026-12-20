@@ -1,22 +1,25 @@
-## 👋 Welcome!
+## 👋 Hi, I'm Euna Byun!
 
-I'm a developer and researcher passionate about **Human-Computer Interaction (HCI)** and immersive experiences (**VR/MR**). 
+I study how people use **AI assistance in games** and interact with objects in **mixed reality**.
 
-- 🔭 Focused on **Game AI** and interaction design for **Mixed Reality**.
-- 🌱 Developing and studying **LLM-based interactive systems**.
-
-<br>
+[Personal website](https://eunabyun.com) · [CV](https://docs.google.com/document/d/10apxZ-0LysYvdw2kMFzKjS67fbBKk2ui86XGeOh1lrc/edit?usp=sharing)
 
 ### 📬 Contact
 <p align="left">
   <a href="mailto:hello124@seoultech.ac.kr"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://velog.io/@pinia124"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/pinia124"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
 
 <br>
 
 ### 📄 Publications
+
+**ACM CHI 2027 (CHI '27: Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems)**
+
+- *Knight Path: Supporting Information Seeking in Nonlinear Games with Context-Aware Assistance and Player-Controlled Disclosure*  
+  Accepted as a full paper
+
+May 10–14, 2027 · Pittsburgh, USA
 
 **ACM CHI 2026 (CHI EA '26: Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems)**  
 
@@ -28,6 +31,13 @@ I'm a developer and researcher passionate about **Human-Computer Interaction (HC
 
 April 13–17, 2026 · Barcelona, Spain
 
+**KSC 2025 (Korea Software Congress 2025)**
+
+- *Effects of Different Lying-Down Postures on 3D Manipulation Performance in Mixed Reality*  
+  pp. 1073–1075 (in Korean)
+
+December 16–19, 2025 · Yeosu, South Korea
+
 <br>
 
 ### 🎓 Education
@@ -36,19 +46,18 @@ April 13–17, 2026 · Barcelona, Spain
 - 🇬🇧 **Northumbria University**, UK (BSc Hons)
 - 🇰🇷 **Seoul National University of Science & Technology (SeoulTech)**, KR (BSc)
 
+**Exchange Student in Computer Science** `(02.2024 – 08.2024)`
+- 🇩🇪 **Hochschule Karlsruhe (HKA)**, Germany
+
 <br>
 
 ### 💡 Experiences & Activities
 
 - **GDGoC (Google Developer Groups on Campus) SeoulTech** 
     - *Member, 5th Gen Web FE Team* `(09.2025 – 06.2026)`
-- **WISET** (Korea Foundation for Women in Science, Engineering, and Technology)
-    - *Research Team Member* `(04.2025 – 10.2025)`
 - **Interaction Lab (IXLAB), SeoulTech**
     - *Undergraduate Researcher* `(02.2025 – 02.2026)`
-- **Hochschule Karlsruhe (HKA), Germany**
-    - *Exchange Student, Computer Science* `(02.2024 – 08.2024)`
-- **Graymood** (SeoulTech Central Band Club)
+- **Graymood** (SeoulTech Band Club)
     - *Executive Member* `(2023)`
 - **Coala** (ITM Dept. Coding Club)
     - *Member* `(2022 – 2025)`
@@ -56,6 +65,9 @@ April 13–17, 2026 · Barcelona, Spain
 <br>
 
 ### 🏆 Awards
+
+**Capstone Design Showcase (2026)**
+- **Gold Prize** — [SilverCode] C'est Paris: An AI-Based 3D Travel Simulation Game
 
 **SeoulTech IT Service Planning & Development Contest**
 - **Gold Prize** - **"Moyeoyo"**: App for Group Meeting Time and Location Coordination `(2025)`
