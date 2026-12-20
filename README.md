@@ -2,8 +2,6 @@
 
 I study how people use **AI assistance in games** and interact with objects in **mixed reality**.
 
-[Personal website](https://eunabyun.com) · [CV](https://docs.google.com/document/d/10apxZ-0LysYvdw2kMFzKjS67fbBKk2ui86XGeOh1lrc/edit?usp=sharing)
-
 ### 📬 Contact
 <p align="left">
   <a href="mailto:hello124@seoultech.ac.kr"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
